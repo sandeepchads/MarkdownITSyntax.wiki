@@ -1,5 +1,5 @@
-**Welcome to the MarkdownITSyntax wiki!**
+ **Welcome to the MarkdownITSyntax wiki!**
 
-**Let's enter a lot of content**
+ **Let's enter a lot of content**
 
-**What seriously?**
+ **What seriously?**
